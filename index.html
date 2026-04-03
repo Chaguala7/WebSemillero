@@ -1,0 +1,767 @@
+<!--
+===================================================================================================
+                  NEXUS — Semillero de Programación Competitiva
+                              Jerson Chaguala
+===================================================================================================
+-->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS | Semillero de Programación Competitiva</title>
+  <link rel="icon" type="image/x-icon" href="./img/Logouniamazonia.png" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg" id="mainNav">
+      <div class="container-fluid px-4">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+          <img src="./img/Logouniamazonia.png" alt="Logo Uniamazonia" height="38" />
+          <span class="brand-name">NEXUS<span class="brand-dot">.</span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <i class="bi bi-list text-white fs-2"></i>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav gap-1">
+            <li class="nav-item"><a class="nav-link nav-item-custom" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link nav-item-custom" href="#sobre">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link nav-item-custom" href="#eventos">Eventos</a></li>
+            <li class="nav-item"><a class="nav-link nav-item-custom" href="#equipo">Equipo</a></li>
+            <li class="nav-item"><a class="nav-link nav-item-custom" href="#resultados">Resultados</a></li>
+            <li class="nav-item"><a class="nav-link nav-item-custom" href="#productos">Productos</a></li>
+            <li class="nav-item"><a class="nav-link nav-item-custom" href="#galeria">Galería</a></li>
+            <li class="nav-item"><a class="nav-link nav-item-custom" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 
+===================================================================================================
+                                LO QUE VA EN EL INICIO 
+===================================================================================================
+    -->
+    <section id="inicio" class="hero-section d-flex align-items-center">
+      <div class="hero-grid-overlay"></div>
+      <div class="container position-relative z-1">
+        <div class="row align-items-center min-vh-100">
+          <div class="col-lg-7 py-5">
+            <p class="hero-label animate__animated animate__fadeInDown">Uniamazonia · Ingeniería de Sistemas</p>
+            <h1 class="hero-title animate__animated animate__fadeInLeft">
+              NEXUS<br /><span class="hero-subtitle">Semillero de<br />Programación<br />Competitiva</span>
+            </h1>
+            <p class="hero-lema animate__animated animate__fadeIn animate__delay-1s">
+              "Donde el algoritmo correcto es la diferencia entre ganar y aprender a ganar."
+            </p>
+            <p class="hero-desc animate__animated animate__fadeIn animate__delay-1s">
+              Formamos programadores de élite listos para ICPC, Codeforces y el mercado global.
+              Somos lógica, estructura y velocidad.
+            </p>
+            <div class="d-flex gap-3 flex-wrap animate__animated animate__fadeInUp animate__delay-1s">
+              <a href="#sobre" class="btn btn-nexus-primary">Conócenos</a>
+              <a href="#eventos" class="btn btn-nexus-outline">Ver eventos</a>
+            </div>
+          </div>
+          <div class="col-lg-5 d-none d-lg-flex justify-content-center py-5">
+            <div class="hero-code-card animate__animated animate__fadeInRight animate__delay-1s">
+              <div class="code-header">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="code-title">nexus.cpp</span>
+              </div>
+              <pre class="code-body"><span class="c-green">#include</span> <span class="c-yellow">&lt;bits/stdc++.h&gt;</span>
+<span class="c-blue">using namespace</span> std;
+
+<span class="c-green">int</span> <span class="c-yellow">main</span>() {
+  <span class="c-blue">string</span> semillero = <span class="c-red">"NEXUS"</span>;
+  <span class="c-blue">int</span> miembros = <span class="c-red">18</span>;
+  <span class="c-blue">int</span> medallas = <span class="c-red">12</span>;
+
+  <span class="c-green">while</span>(true) {
+    entrenar();
+    competir();
+    <span class="c-green">if</span>(problema_resuelto)
+      medallas++;
+  }
+  <span class="c-blue">return</span> <span class="c-red">0</span>;
+}</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 
+===================================================================================================
+                                LO QUE VA EN EL SEMILLERO 
+===================================================================================================
+    -->
+    <section id="sobre" class="section-dark py-5">
+      <div class="container py-4">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">// 01</span>
+          <h2 class="section-title">Sobre el Semillero</h2>
+        </div>
+
+        <div class="row align-items-center mb-5" data-aos="fade-up">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <div class="sobre-card">
+              <div class="sobre-icon"><i class="bi bi-clock-history"></i></div>
+              <h3>Reseña Histórica</h3>
+              <p>NEXUS nació en 2018 como una iniciativa informal de cinco estudiantes que querían prepararse para la
+                ICPC. Vinculado al grupo de investigación <strong>GIECOM</strong> de la Universidad de la Amazonia,
+                creció rápidamente hasta convertirse en la unidad de élite técnica más reconocida del programa.</p>
+              <p>Hoy cuenta con más de 18 miembros activos, ha representado a Uniamazonia en competencias regionales y
+                nacionales, y consolida su presencia en el ranking de la Red de Programación Competitiva (RPC).</p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="timeline">
+              <div class="tl-item" data-aos="fade-left" data-aos-delay="100">
+                <div class="tl-year">2018</div>
+                <div class="tl-content">Fundación informal — 5 estudiantes, 1 computador</div>
+              </div>
+              <div class="tl-item" data-aos="fade-left" data-aos-delay="200">
+                <div class="tl-year">2019</div>
+                <div class="tl-content">Primer equipo en la CCPL Clasificatoria Regional</div>
+              </div>
+              <div class="tl-item" data-aos="fade-left" data-aos-delay="300">
+                <div class="tl-year">2021</div>
+                <div class="tl-content">Reconocimiento oficial como semillero GIECOM</div>
+              </div>
+              <div class="tl-item" data-aos="fade-left" data-aos-delay="400">
+                <div class="tl-year">2023</div>
+                <div class="tl-content">Top 15 nacional RPC — primer logro histórico</div>
+              </div>
+              <div class="tl-item" data-aos="fade-left" data-aos-delay="500">
+                <div class="tl-year">2025</div>
+                <div class="tl-content">18 miembros activos, 12 medallas acumuladas</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="mv-card">
+              <div class="mv-icon"><i class="bi bi-bullseye"></i></div>
+              <h4>Misión</h4>
+              <p>Potenciar las habilidades técnicas de los estudiantes mediante la práctica intensiva de algoritmos,
+                estructuras de datos y resolución de problemas bajo presión, para destacar en el mercado global y en
+                competencias internacionales.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="mv-card">
+              <div class="mv-icon"><i class="bi bi-eye"></i></div>
+              <h4>Visión 2030</h4>
+              <p>Ser el principal Hub de Talento Técnico de la región amazónica, liderando el ranking ICPC del sur de
+                Colombia y produciendo ingenieros con inserción laboral en empresas tecnológicas Tier-1.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="mv-card">
+              <div class="mv-icon"><i class="bi bi-trophy"></i></div>
+              <h4>Objetivos</h4>
+              <ul class="obj-list">
+                <li>Clasificar al ICPC World Finals antes de 2027</li>
+                <li>Mantener top 10 nacional en RPC</li>
+                <li>Capacitar 30+ estudiantes al año</li>
+                <li>Publicar 2 artículos anuales</li>
+                <li>Desarrollar proyectos de impacto regional</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div data-aos="fade-up">
+          <h3 class="sub-title mb-4">Líneas de Investigación</h3>
+          <div class="row g-3">
+            <div class="col-sm-6 col-lg-3">
+              <div class="linea-card">
+                <i class="bi bi-diagram-3"></i>
+                <h5>Algoritmos y Estructuras de Datos</h5>
+                <p>Diseño e implementación de algoritmos de alto rendimiento para solución de problemas complejos.</p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="linea-card">
+                <i class="bi bi-graph-up-arrow"></i>
+                <h5>Optimización Combinatoria</h5>
+                <p>Técnicas de programación dinámica, greedy y flujos para problemas de optimización.</p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="linea-card">
+                <i class="bi bi-cpu"></i>
+                <h5>Computación de Alto Rendimiento</h5>
+                <p>Paralelismo, complejidad computacional y soluciones eficientes en tiempo y memoria.</p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="linea-card">
+                <i class="bi bi-robot"></i>
+                <h5>Inteligencia Artificial Aplicada</h5>
+                <p>Aplicación de IA y ML como herramientas complementarias en el desarrollo de soluciones.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 
+===================================================================================================
+                                LO QUE VA EN EVENTOS
+===================================================================================================
+    -->
+
+    <section id="eventos" class="section-light py-5">
+      <div class="container py-4">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">// 02</span>
+          <h2 class="section-title dark">Eventos</h2>
+        </div>
+
+        <h3 class="sub-title dark mb-4" data-aos="fade-up">Próximos Eventos</h3>
+        <div class="row g-4 mb-5">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="event-card upcoming">
+              <div class="event-date-badge"><span class="day">15</span><span class="month">Abr</span></div>
+              <div class="event-tag">Competencia</div>
+              <h4>CCPL Fase Regional 2026</h4>
+              <p class="event-meta"><i class="bi bi-geo-alt"></i> Auditorio Uniamazonia, Florencia</p>
+              <p class="event-desc">Clasificatoria regional de la CCPL hacia la fase nacional ICPC. Participarán equipos
+                de 3 universidades del sur de Colombia.</p>
+              <a href="#contacto" class="btn btn-sm btn-nexus-primary mt-2">Inscribirse</a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="event-card upcoming">
+              <div class="event-date-badge"><span class="day">28</span><span class="month">Abr</span></div>
+              <div class="event-tag">Taller</div>
+              <h4>Workshop: Grafos y Flujos</h4>
+              <p class="event-meta"><i class="bi bi-geo-alt"></i> Sala de Cómputo B, Bloque 6</p>
+              <p class="event-desc">Taller intensivo de 6 horas sobre algoritmos de grafos: Dijkstra, Bellman-Ford,
+                flujo máximo y sus aplicaciones en problemas reales.</p>
+              <a href="#contacto" class="btn btn-sm btn-nexus-primary mt-2">Inscribirse</a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="event-card upcoming">
+              <div class="event-date-badge"><span class="day">10</span><span class="month">May</span></div>
+              <div class="event-tag">Hackathon</div>
+              <h4>NexusHack 2026</h4>
+              <p class="event-meta"><i class="bi bi-geo-alt"></i> Campus Principal Uniamazonia</p>
+              <p class="event-desc">Hackathon de 24 horas abierto a todos los estudiantes de ingeniería. Premios para
+                los tres primeros lugares y carta de recomendación.</p>
+              <a href="#contacto" class="btn btn-sm btn-nexus-primary mt-2">Inscribirse</a>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-title dark mb-4" data-aos="fade-up">Eventos Pasados</h3>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="event-card past">
+              <div class="event-date-badge past-badge"><span class="day">18</span><span class="month">Feb</span></div>
+              <div class="event-tag past-tag">Completado</div>
+              <h4>Simulacro ICPC 2026</h4>
+              <p class="event-meta"><i class="bi bi-geo-alt"></i> Laboratorio de Sistemas</p>
+              <p class="event-desc">Simulacro de 5 horas replicando las condiciones del ICPC. Participaron 6 equipos de
+                la universidad.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="event-card past">
+              <div class="event-date-badge past-badge"><span class="day">05</span><span class="month">Mar</span></div>
+              <div class="event-tag past-tag">Completado</div>
+              <h4>Charla: Carreras en Big Tech</h4>
+              <p class="event-meta"><i class="bi bi-geo-alt"></i> Auditorio principal</p>
+              <p class="event-desc">Ex-alumno y actual ingeniero en Google compartió su experiencia sobre entrevistas
+                técnicas y preparación FAANG.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="event-card past">
+              <div class="event-date-badge past-badge"><span class="day">22</span><span class="month">Mar</span></div>
+              <div class="event-tag past-tag">Completado</div>
+              <h4>Bootcamp DP Intensivo</h4>
+              <p class="event-meta"><i class="bi bi-geo-alt"></i> Sala de Cómputo A</p>
+              <p class="event-desc">3 días de programación dinámica avanzada: mochila, LCS, árboles DP y optimizaciones
+                con divide & conquer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 
+===================================================================================================
+                                LO QUE VA EN EQUIPO
+===================================================================================================
+    -->
+    <section id="equipo" class="section-dark py-5">
+      <div class="container py-4">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">// 03</span>
+          <h2 class="section-title">Equipos de Trabajo</h2>
+        </div>
+
+        <div class="team-group mb-5" data-aos="fade-up">
+          <div class="team-group-header">
+            <i class="bi bi-cpu-fill"></i>
+            <div>
+              <h3>Equipo Alpha</h3>
+              <p>Especialistas en algoritmos de grafos y optimización. Equipo principal para ICPC.</p>
+            </div>
+          </div>
+          <div class="row g-4 mt-2">
+            <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+              <div class="member-card">
+                <div class="member-avatar" style="background:linear-gradient(135deg,#369E4A,#1a4d27)"><span>SC</span>
+                </div>
+                <h5>Santiago Corrales</h5><span class="member-role">Capitán — Grafos</span>
+                <div class="member-socials"><a href="#"><i class="bi bi-github"></i></a><a href="#"><i
+                      class="bi bi-linkedin"></i></a></div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="150">
+              <div class="member-card">
+                <div class="member-avatar" style="background:linear-gradient(135deg,#1a6b8a,#0d3348)"><span>LM</span>
+                </div>
+                <h5>Laura Muñoz</h5><span class="member-role">Programación Dinámica</span>
+                <div class="member-socials"><a href="#"><i class="bi bi-github"></i></a><a href="#"><i
+                      class="bi bi-linkedin"></i></a></div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+              <div class="member-card">
+                <div class="member-avatar" style="background:linear-gradient(135deg,#7a3e9d,#3d1a52)"><span>DR</span>
+                </div>
+                <h5>Diego Ramírez</h5><span class="member-role">Geometría Computacional</span>
+                <div class="member-socials"><a href="#"><i class="bi bi-github"></i></a><a href="#"><i
+                      class="bi bi-linkedin"></i></a></div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="250">
+              <div class="member-card">
+                <div class="member-avatar" style="background:linear-gradient(135deg,#b5451b,#5c1f09)"><span>VP</span>
+                </div>
+                <h5>Valentina Peña</h5><span class="member-role">Estructuras de Datos</span>
+                <div class="member-socials"><a href="#"><i class="bi bi-github"></i></a><a href="#"><i
+                      class="bi bi-linkedin"></i></a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-group mb-5" data-aos="fade-up">
+          <div class="team-group-header">
+            <i class="bi bi-lightning-charge-fill"></i>
+            <div>
+              <h3>Equipo Beta</h3>
+              <p>Enfocados en matemáticas combinatorias y teoría de números. Competidores en Codeforces y VJudge.</p>
+            </div>
+          </div>
+          <div class="row g-4 mt-2">
+            <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+              <div class="member-card">
+                <div class="member-avatar" style="background:linear-gradient(135deg,#c9a227,#5e4a0d)"><span>JC</span>
+                </div>
+                <h5>Jerson Chavez</h5><span class="member-role">Capitán — Teoría de Números</span>
+                <div class="member-socials"><a href="#"><i class="bi bi-github"></i></a><a href="#"><i
+                      class="bi bi-linkedin"></i></a></div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="150">
+              <div class="member-card">
+                <div class="member-avatar" style="background:linear-gradient(135deg,#2e86ab,#0d3d52)"><span>AO</span>
+                </div>
+                <h5>Andrés Ortega</h5><span class="member-role">Combinatoria</span>
+                <div class="member-socials"><a href="#"><i class="bi bi-github"></i></a><a href="#"><i
+                      class="bi bi-linkedin"></i></a></div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+              <div class="member-card">
+                <div class="member-avatar" style="background:linear-gradient(135deg,#4a9e6b,#1a3d2b)"><span>IS</span>
+                </div>
+                <h5>Isabella Salazar</h5><span class="member-role">Greedy & Sorting</span>
+                <div class="member-socials"><a href="#"><i class="bi bi-github"></i></a><a href="#"><i
+                      class="bi bi-linkedin"></i></a></div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="250">
+              <div class="member-card">
+                <div class="member-avatar" style="background:linear-gradient(135deg,#8b3a8b,#3d1a3d)"><span>FT</span>
+                </div>
+                <h5>Felipe Torres</h5><span class="member-role">Búsqueda y Backtracking</span>
+                <div class="member-socials"><a href="#"><i class="bi bi-github"></i></a><a href="#"><i
+                      class="bi bi-linkedin"></i></a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-group" data-aos="fade-up">
+          <div class="team-group-header">
+            <i class="bi bi-stars"></i>
+            <div>
+              <h3>Equipo Gamma — Semillero Junior</h3>
+              <p>Nuevos talentos en formación. Estudiantes de primeros semestres en proceso de entrenamiento base.</p>
+            </div>
+          </div>
+          <div class="row g-4 mt-2">
+            <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+              <div class="member-card">
+                <div class="member-avatar" style="background:linear-gradient(135deg,#369E4A,#0d3318)"><span>MG</span>
+                </div>
+                <h5>María Gómez</h5><span class="member-role">Entrenamiento — Nivel 1</span>
+                <div class="member-socials"><a href="#"><i class="bi bi-github"></i></a></div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="150">
+              <div class="member-card">
+                <div class="member-avatar" style="background:linear-gradient(135deg,#1a8ab5,#0a3d52)"><span>RC</span>
+                </div>
+                <h5>Rodolfo Castro</h5><span class="member-role">Entrenamiento — Nivel 1</span>
+                <div class="member-socials"><a href="#"><i class="bi bi-github"></i></a></div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+              <div class="member-card">
+                <div class="member-avatar" style="background:linear-gradient(135deg,#b04a2a,#521e0d)"><span>NL</span>
+                </div>
+                <h5>Natalia López</h5><span class="member-role">Entrenamiento — Nivel 2</span>
+                <div class="member-socials"><a href="#"><i class="bi bi-github"></i></a></div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="250">
+              <div class="member-card">
+                <div class="member-avatar" style="background:linear-gradient(135deg,#7a5fa0,#311f52)"><span>CH</span>
+                </div>
+                <h5>Carlos Herrera</h5><span class="member-role">Entrenamiento — Nivel 2</span>
+                <div class="member-socials"><a href="#"><i class="bi bi-github"></i></a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 
+===================================================================================================
+                                LO QUE VA EN RESULTADOS
+===================================================================================================
+    -->
+    <section id="resultados" class="section-light py-5">
+      <div class="container py-4">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">// 04</span>
+          <h2 class="section-title dark">Resultados de Investigación</h2>
+        </div>
+        <div class="row g-4 mb-5">
+          <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="stat-card"><span class="stat-num">12</span><span class="stat-label">Medallas</span></div>
+          </div>
+          <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="stat-card"><span class="stat-num">4</span><span class="stat-label">Proyectos</span></div>
+          </div>
+          <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="stat-card"><span class="stat-num">850+</span><span class="stat-label">Problemas resueltos</span>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+            <div class="stat-card"><span class="stat-num">Top 15</span><span class="stat-label">Ranking RPC</span></div>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="result-card">
+              <div class="result-icon"><i class="bi bi-map"></i></div>
+              <div>
+                <h4>SistemaRutas Amazónico</h4>
+                <p>Aplicación de algoritmos de rutas mínimas para optimizar el transporte fluvial entre corregimientos
+                  del Caquetá. Reducción del 23% en tiempos de planificación logística.</p>
+                <span class="result-badge">Algoritmos de Grafos</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="result-card">
+              <div class="result-icon"><i class="bi bi-calendar-check"></i></div>
+              <div>
+                <h4>SchedulerAI — Horarios Académicos</h4>
+                <p>Sistema de asignación de horarios universitarios usando programación con restricciones y optimización
+                  greedy. Implementado en el departamento de Sistemas.</p>
+                <span class="result-badge">Optimización Combinatoria</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="result-card">
+              <div class="result-icon"><i class="bi bi-tree"></i></div>
+              <div>
+                <h4>BioIndex Caquetá</h4>
+                <p>Herramienta de análisis computacional para clasificar especies de flora mediante algoritmos de
+                  similitud de cadenas y árboles de sufijos.</p>
+                <span class="result-badge">Bioinformática Computacional</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="result-card">
+              <div class="result-icon"><i class="bi bi-shield-check"></i></div>
+              <div>
+                <h4>CryptoNEXUS — Cifrado Aplicado</h4>
+                <p>Implementación educativa de algoritmos criptográficos clásicos con visualización paso a paso. Usado
+                  como material de apoyo en la asignatura de Seguridad Informática.</p>
+                <span class="result-badge">Criptografía Aplicada</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 
+===================================================================================================
+                                LO QUE VA EN PRODUCTOS ACADÉMICOS
+===================================================================================================
+    -->
+    <section id="productos" class="section-dark py-5">
+      <div class="container py-4">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">// 05</span>
+          <h2 class="section-title">Productos Académicos</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="product-card">
+              <div class="product-type book"><i class="bi bi-book"></i> Libro</div>
+              <h4>Guía NEXUS de Programación Competitiva</h4>
+              <p class="product-authors"><i class="bi bi-person"></i> Corrales, S. · Muñoz, L. · Ramírez, D.</p>
+              <p class="product-year"><i class="bi bi-calendar"></i> 2024</p>
+              <p>Manual completo de preparación para ICPC: desde complejidad algorítmica hasta geometría computacional
+                avanzada.</p>
+              <a href="#" class="btn btn-nexus-outline-sm mt-2"><i class="bi bi-download"></i> Descargar PDF</a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="product-card">
+              <div class="product-type article"><i class="bi bi-file-earmark-text"></i> Artículo</div>
+              <h4>Optimización de Rutas Mínimas en Redes Fluviales Amazónicas</h4>
+              <p class="product-authors"><i class="bi bi-person"></i> Corrales, S. · Herrera, C.</p>
+              <p class="product-year"><i class="bi bi-calendar"></i> 2023 · Congreso CIIS Colombia</p>
+              <p>Aplicación de Dijkstra modificado para redes con múltiples restricciones en el contexto amazónico.</p>
+              <a href="#" class="btn btn-nexus-outline-sm mt-2"><i class="bi bi-box-arrow-up-right"></i> Ver
+                publicación</a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="product-card">
+              <div class="product-type article"><i class="bi bi-file-earmark-text"></i> Artículo</div>
+              <h4>Programación Dinámica como Herramienta Pedagógica en Ingeniería</h4>
+              <p class="product-authors"><i class="bi bi-person"></i> Muñoz, L. · Peña, V.</p>
+              <p class="product-year"><i class="bi bi-calendar"></i> 2024 · Revista Educación en Ingeniería</p>
+              <p>Propuesta metodológica para enseñar DP desde problemas reales usando plataformas de juicio en línea.
+              </p>
+              <a href="#" class="btn btn-nexus-outline-sm mt-2"><i class="bi bi-box-arrow-up-right"></i> Ver
+                publicación</a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="product-card">
+              <div class="product-type ponencia"><i class="bi bi-mic"></i> Ponencia</div>
+              <h4>NEXUS en la RPC: Experiencia y Metodología de Entrenamiento</h4>
+              <p class="product-authors"><i class="bi bi-person"></i> Corrales, S. · Chavez, J.</p>
+              <p class="product-year"><i class="bi bi-calendar"></i> 2023 · Seminario Uniamazonia</p>
+              <p>Presentación de la metodología de entrenamiento semanal del semillero y sus resultados en competencias
+                nacionales.</p>
+              <a href="#" class="btn btn-nexus-outline-sm mt-2"><i class="bi bi-download"></i> Descargar slides</a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+            <div class="product-card">
+              <div class="product-type informe"><i class="bi bi-file-earmark-bar-graph"></i> Informe</div>
+              <h4>Informe de Gestión NEXUS 2023–2024</h4>
+              <p class="product-authors"><i class="bi bi-person"></i> Dirección NEXUS · GIECOM</p>
+              <p class="product-year"><i class="bi bi-calendar"></i> 2024</p>
+              <p>Informe anual de actividades, logros, estadísticas de participación y proyecciones del semillero.</p>
+              <a href="#" class="btn btn-nexus-outline-sm mt-2"><i class="bi bi-download"></i> Descargar PDF</a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
+            <div class="product-card">
+              <div class="product-type book"><i class="bi bi-book"></i> Libro</div>
+              <h4>100 Problemas Clásicos Comentados — NEXUS Edition</h4>
+              <p class="product-authors"><i class="bi bi-person"></i> Equipo Alpha & Beta</p>
+              <p class="product-year"><i class="bi bi-calendar"></i> 2025</p>
+              <p>Colección de 100 problemas clásicos con soluciones explicadas, análisis de complejidad y variantes de
+                práctica.</p>
+              <a href="#" class="btn btn-nexus-outline-sm mt-2"><i class="bi bi-download"></i> Descargar PDF</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 
+===================================================================================================
+                                LO QUE VA EN LA GALERÍA
+===================================================================================================
+    -->
+    <section id="galeria" class="section-light py-5">
+      <div class="container py-4">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">// 06</span>
+          <h2 class="section-title dark">Galería</h2>
+        </div>
+        <div class="gallery-grid" data-aos="fade-up">
+          <div class="gallery-item gi-large">
+            <img src="./img/8.png" alt="Competencia ICPC" data-caption="NexusHack 2024" />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+          <div class="gallery-item">
+            <img src="./img/2.jpg" alt="Entrenamiento" data-caption="Sesión de entrenamiento semanal" />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+          <div class="gallery-item">
+            <img src="./img/todos.png" alt="Hackathon" data-caption="" />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+          <div class="gallery-item gi-wide">
+            <img src="./img/1.jpg" alt="Premiación" data-caption="Clasificatoria CCPL 2025" />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+          <div class="gallery-item">
+            <img src="./img/5.png" alt="Premiación" data-caption="Dia del locutor" />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+          <div class="gallery-item">
+            <img src="./img/9.png" alt="Premiación" data-caption="Premiación Regional 2024" />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+          <div class="gallery-item gi-large">
+            <img src="./img/6.png" alt="Premiación" data-caption="Inscripciones abiertas 2026 II" />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+          <div class="gallery-item gi-wide">
+            <img src="./img/7.png" alt="Premiación" data-caption="Sesión de entrenamiento semanal" />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 
+===================================================================================================
+                                LO QUE VA EN CONTACTO
+===================================================================================================
+    -->
+    <section id="contacto" class="section-dark py-5">
+      <div class="container py-4">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">// 07</span>
+          <h2 class="section-title">Contacto</h2>
+        </div>
+        <div class="row g-5">
+          <div class="col-lg-5" data-aos="fade-right">
+            <div class="contact-info">
+              <h3>¿Quieres unirte a NEXUS?</h3>
+              <p>Estamos abiertos a todos los estudiantes de Ingeniería de Sistemas con ganas de crecer. Escríbenos o
+                visítanos en los horarios de entrenamiento.</p>
+              <div class="contact-item"><i
+                  class="bi bi-envelope-fill"></i><span>nexus.semillero@uniamazonia.edu.co</span></div>
+              <div class="contact-item"><i class="bi bi-geo-alt-fill"></i><span>Bloque 6, Sala de Cómputo
+                  B<br />Universidad de la Amazonia, Florencia, Caquetá</span></div>
+              <div class="contact-item"><i class="bi bi-clock-fill"></i><span>Entrenamientos: Viernes 4 pm</span></div>
+              <div class="contact-socials mt-3">
+                <a href="https://github.com/Chaguala7?tab=overview&from=2026-04-01&to=2026-04-01" title="GitHub"><i
+                    class="bi bi-github"></i></a>
+                <a href="https://www.linkedin.com/in/jerson-chaguala-6739881ba/?skipRedirect=true" title="LinkedIn"><i
+                    class="bi bi-linkedin"></i></a>
+                <a href="https://www.instagram.com/jerson7cr7/" title="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.youtube.com/@chaguala_cr7" title="YouTube"><i class="bi bi-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <div class="contact-form-card">
+              <div id="formSuccess" class="alert-success-msg" style="display:none;">
+                <i class="bi bi-check-circle-fill"></i> ¡Mensaje enviado! Te contactaremos pronto.
+              </div>
+              <div id="contactFormFields">
+                <div class="mb-4">
+                  <label class="form-label-custom">Nombre completo</label>
+                  <input type="text" id="contactNombre" class="form-control-custom" placeholder="Tu nombre" />
+                </div>
+                <div class="mb-4">
+                  <label class="form-label-custom">Correo electrónico</label>
+                  <input type="email" id="contactCorreo" class="form-control-custom" placeholder="correo@ejemplo.com" />
+                </div>
+                <div class="mb-4">
+                  <label class="form-label-custom">Mensaje</label>
+                  <textarea id="contactMensaje" class="form-control-custom" rows="5"
+                    placeholder="¿En qué podemos ayudarte?"></textarea>
+                </div>
+                <button class="btn btn-nexus-primary w-100" onclick="enviarFormulario()">
+                  <i class="bi bi-send"></i> Enviar mensaje
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row align-items-center py-4">
+        <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+          <div class="d-flex align-items-center gap-2 justify-content-center justify-content-md-start">
+            <img src="./img/LogoSemillero-removebg-preview.png" alt="NEXUS" height="40" />
+            <span class="footer-brand">NEXUS</span>
+          </div>
+          <p class="footer-sub mt-1">Semillero de Programación Competitiva</p>
+        </div>
+        <div class="col-md-4 text-center mb-3 mb-md-0">
+          <p class="footer-copy">© 2026 NEXUS · Uniamazonia<br />Todos los derechos reservados</p>
+        </div>
+        <div class="col-md-4 text-center text-md-end">
+          <a href="#inicio" class="btn btn-nexus-outline-sm">↑ Volver arriba</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de galería -->
+  <div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content bg-transparent border-0">
+        <div class="modal-body p-0 text-center position-relative">
+          <img src="" id="modalImg" class="gallery-modal-img" />
+          <p id="modalCaption" class="gallery-modal-caption"></p>
+          <button class="gallery-close" data-bs-dismiss="modal"><i class="bi bi-x-lg"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
